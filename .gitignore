@@ -1,0 +1,13 @@
+# Backups de dados pessoais
+studyflow-backup-*.json
+*Historico*
+*historico*
+backups/
+.env
+.env.*
+*.pem
+*.key
+*.zip
+*.tar.gz
+.DS_Store
+node_modules/
